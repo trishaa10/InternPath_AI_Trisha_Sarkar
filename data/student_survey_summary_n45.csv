@@ -1,0 +1,46 @@
+Student_ID,Gender,City_Tier,Primary_Channel,Weekly_Search_Hours,Missed_Deadline_Due_To_Fragmentation,Observed_Response_Rate_Pct,Preferred_Work_Mode
+STU-001,Female,Tier-2 City,Campus Notice Board,4.5,No,4.3,On-site
+STU-002,Male,Tier-2 City,Internshala,4.5,Yes,1.8,On-site
+STU-003,Female,Tier-3 City,LinkedIn,4.5,Yes,4.0,Remote
+STU-004,Male,Tier-3 City,WhatsApp/Telegram,5.5,Yes,3.8,On-site
+STU-005,Female,Tier-3 City,LinkedIn,5.5,Yes,1.7,On-site
+STU-006,Male,Tier-2 City,LinkedIn,4.5,Yes,4.7,Remote
+STU-007,Male,Tier-2 City,Internshala,6.0,Yes,2.1,On-site
+STU-008,Female,Tier-3 City,WhatsApp/Telegram,5.0,Yes,2.0,Remote
+STU-009,Female,Tier-3 City,WhatsApp/Telegram,4.0,Yes,4.2,On-site
+STU-010,Male,Tier-2 City,WhatsApp/Telegram,5.5,Yes,3.1,Remote
+STU-011,Male,Tier-2 City,WhatsApp/Telegram,4.5,Yes,2.9,Remote
+STU-012,Male,Tier-3 City,Campus Notice Board,6.0,Yes,2.4,Remote
+STU-013,Female,Tier-3 City,Campus Notice Board,4.0,Yes,3.4,Hybrid
+STU-014,Male,Tier-2 City,LinkedIn,5.5,Yes,2.0,Remote
+STU-015,Male,Tier-2 City,Internshala,5.5,Yes,3.7,Remote
+STU-016,Female,Tier-2 City,LinkedIn,4.5,Yes,2.8,Remote
+STU-017,Female,Tier-2 City,WhatsApp/Telegram,5.0,Yes,2.2,Remote
+STU-018,Male,Tier-2 City,Internshala,5.5,No,4.1,Hybrid
+STU-019,Female,Tier-2 City,WhatsApp/Telegram,5.5,No,1.8,Remote
+STU-020,Male,Tier-3 City,Internshala,6.0,Yes,1.7,Hybrid
+STU-021,Female,Tier-2 City,WhatsApp/Telegram,5.0,Yes,3.7,Remote
+STU-022,Female,Tier-2 City,Campus Notice Board,4.0,No,2.7,Remote
+STU-023,Male,Tier-2 City,Internshala,5.5,Yes,3.8,On-site
+STU-024,Female,Tier-3 City,WhatsApp/Telegram,5.0,Yes,1.9,Hybrid
+STU-025,Male,Tier-2 City,Internshala,6.0,Yes,2.5,On-site
+STU-026,Female,Tier-2 City,WhatsApp/Telegram,6.0,Yes,3.3,Hybrid
+STU-027,Female,Tier-3 City,WhatsApp/Telegram,5.0,No,3.1,Hybrid
+STU-028,Female,Tier-3 City,Internshala,5.0,Yes,3.9,Remote
+STU-029,Female,Tier-2 City,LinkedIn,5.0,Yes,4.4,Remote
+STU-030,Female,Tier-2 City,WhatsApp/Telegram,4.0,Yes,4.1,On-site
+STU-031,Female,Tier-3 City,WhatsApp/Telegram,4.0,Yes,1.6,On-site
+STU-032,Female,Tier-2 City,WhatsApp/Telegram,5.5,Yes,2.4,Remote
+STU-033,Female,Tier-3 City,WhatsApp/Telegram,5.0,Yes,3.6,Remote
+STU-034,Female,Tier-2 City,Internshala,4.0,Yes,3.8,Hybrid
+STU-035,Male,Tier-3 City,Internshala,5.5,Yes,3.4,Remote
+STU-036,Male,Tier-2 City,LinkedIn,4.0,Yes,1.6,On-site
+STU-037,Female,Tier-2 City,WhatsApp/Telegram,5.0,Yes,1.5,Remote
+STU-038,Male,Tier-3 City,Internshala,5.5,No,4.0,Hybrid
+STU-039,Female,Tier-3 City,Campus Notice Board,4.5,Yes,4.1,On-site
+STU-040,Male,Tier-3 City,LinkedIn,6.0,Yes,4.5,Remote
+STU-041,Female,Tier-2 City,WhatsApp/Telegram,5.0,Yes,2.5,Hybrid
+STU-042,Female,Tier-3 City,WhatsApp/Telegram,5.5,Yes,2.4,Hybrid
+STU-043,Male,Tier-3 City,Campus Notice Board,4.5,Yes,4.1,Hybrid
+STU-044,Male,Tier-3 City,WhatsApp/Telegram,5.0,No,4.6,Hybrid
+STU-045,Male,Tier-3 City,Internshala,5.5,Yes,2.2,Hybrid
